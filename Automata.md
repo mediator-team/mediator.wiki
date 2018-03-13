@@ -1,4 +1,4 @@
-Automaton is the basic behavioral unit in Mediator. Let us start from a very simple case, a **Queue** which is defined as follows:
+Automaton is the basic behavioral unit in Mediator. Let us start with a very simple case, a **Queue** which is defined as follows:
 
     automaton <T:type,size:int> Queue(A:in T, B:out T) {
         variables {
@@ -31,7 +31,7 @@ Automaton is the basic behavioral unit in Mediator. Let us start from a very sim
         }
     }
 
-Informally, this automaton is a queue where data type is `T` and buffer size is `size`. It has two ports, an input port `A` and an output `B`. When the buffer isn't full and the input port is ready for reading, the automaton reads a value from `A` and stores it in the buffer. Meanwhile, when the buffer is not empty and `B` is ready for writing, the automaton writes 
+Informally, this automaton is a queue where the data type is `T` and buffer size is `size`. It has two ports, an input port `A` and an output `B`. When the buffer isn't full and the input port is ready for reading, the automaton reads a value from `A` and stores it in the buffer. Meanwhile, when the buffer is not empty and `B` is ready for writing, the automaton writes 
 
 ## grammar
 
@@ -49,7 +49,7 @@ Informally, this automaton is a queue where data type is `T` and buffer size is 
 
 ## template
 
-A template includes a set of parameters for the automaton. Formal definition of templates are basically the same as templates in [functions](#).
+A template includes a set of parameters for the automaton. The formal definition of templates is basically the same as templates in [functions](./functions).
 
 ## name
 
@@ -57,4 +57,4 @@ The identifier of the automaton.
 
 ## interface
 
-Interfaces describe how an automata (systems as well) interacts with its environment. 
+Interfaces describe how an automaton (systems as well) interacts with its environment. 
