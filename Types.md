@@ -27,6 +27,11 @@ A tuple type is composed by a non-empty pair of types, formally defined by `'(' 
 (int 0 .. 19, int 0 .. 79)
 ```
 
+
+### union
+
+Any two or more types can be forms a union. We call the original types the 'base types' of a union.
+
 ### type aliases
 ```
 typedef (int 0 .. 19, int 0 .. 79) as screen_coordinate;
