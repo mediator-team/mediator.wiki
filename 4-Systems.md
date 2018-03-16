@@ -30,4 +30,4 @@ system <T:type> testbench() {
 
 ## template
 
-Templates of systems essentially have the same form as in [functions](./functions) and [automata](./automata).
+Templates of systems essentially have the same form as in [functions](./2-functions) and [automata](./3-automata).
