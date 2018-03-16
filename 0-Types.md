@@ -37,4 +37,8 @@ Any two or more types can be forms a union. We call the original types the 'base
 typedef (int 0 .. 19, int 0 .. 79) as screen_coordinate;
 ```
 
+## parameter types
+
+Parameter types are only used in template parameters. 
+
 ## subtyping
