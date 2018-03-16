@@ -49,7 +49,7 @@ Informally, this automaton is a queue where the data type is `T` and buffer size
 
 ## template
 
-A template includes a set of parameters for the automaton. The formal definition of templates is basically the same as templates in [functions](./functions).
+A template includes a set of parameters for the automaton. The formal definition of templates is basically the same as templates in [functions](./2-functions).
 
 ## name
 
