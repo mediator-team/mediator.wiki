@@ -1,1 +1,1 @@
-.
+The term, or expression, is one of the basic concepts in **Mediator**.
