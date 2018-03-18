@@ -84,12 +84,40 @@ We say a type is *initialized* if it is equipped with an initial value. The init
 For example, if we define a variable with type `int`, we will be told that the variable is not properly initialized. Instead, we should use `int init 0` if we want the variable to be initialized as zero.
 
 ### type alias
+We can use `typedef` statements to give a name for certain types. For example:
 ```
 typedef (int 0 .. 19, int 0 .. 79) as screen_coordinate;
 ```
  
 # types of other language elements
 
-Parameter types are only used in template parameters. 
+## type of functions
+Unlike functional programming languages, functions in **Mediator** are not a term. But they do have their types so that we can put them in template parameters. Types of functions are denoted by:
 
-## subtyping
+```
+<function_type> ::= 'func' '(' (<type> (',' <type>)*)? ')' ':' <type>
+```
+
+where the types in the brackets denote the types of its arguments (correspondingly) and the last type (outside the brackets) is the type of its return value.
+
+For example, a function that accepts two integers and returns a new integer has the type
+```
+func (int, int) : int
+```
+and the following function add is one of the implementations that has such a type:
+```
+function add(a:int, b:int) :int {
+  return a + b;
+}
+```
+
+## type of entities
+
+Types of automata and systems are denoted by `<entity_type>`. Entity types include the ports of the entity instance (can be an automaton or a system). Formally, they are in forms of:
+
+```
+<entity_type> ::= 'entity' '(' (<ID> ':' <direction> <type> (',' <ID> ':' <direction> <type>)*)? ')'
+<direction>   ::= 'in' | 'out'
+```
+
+Entity types are mainly used in systems as types of components.
