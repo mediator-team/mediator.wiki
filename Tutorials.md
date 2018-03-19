@@ -1,3 +1,28 @@
+## 0 download and build the project
+
+when you run the main function in Core.java or run the packaged jar file under terminal, it will print something like this:
+
+```
+Mediator Backend ver. 0.0.1
+Loading plugins ... loaded.
+==================== Plugins list ====================
+
+> Simulator ver. 0.0.1 (a simple simulator based on parallel semantics)
+> Arduino C code generator ver. 0.0.1 (providing support for Arduino C code generation)
+
+================= Supported Commands =================
+
+-  selfcheck (from plugin <built-in>)
+-       help (from plugin <built-in>)
+-      debug (from plugin <built-in>)
+-   generate (from plugin <built-in>)
+-      parse (from plugin <built-in>)
+
+please use `<mediator> <command> -h` for further details about commands.
+```
+
+The default output of mediator lists the plugins in the system, and more specifically the commands that can be executed. You can always use the `-h` option to show detailed help on a certain command.
+
 ## 1 a simple mediator model
 
 We write a simple automaton without input and output, like this
