@@ -38,3 +38,5 @@ automaton counter () {
   }
 }
 ```
+
+## 2 generate the model to an executable piece of code
