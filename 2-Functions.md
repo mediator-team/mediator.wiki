@@ -58,3 +58,20 @@ function bigger(int a, int b) : bool {
   }
 }
 ```
+
+#### template
+
+Templates include parameters that make the function definition more generic. They can be regarded as micros (but only used in the function where they are defined). As a result, a parameter in the template can be referred anywhere after its definition (even in the types of other parameters!)
+
+For example, if we want to define a function that operates on lists of various types and lengths, we can code like this:
+
+```
+function <T:type, len:int> f(v: T[len]) : int { ... }
+```
+
+Parameters of a function can be terms and types. A term parameter must be declared together with its type (e.g. len) and a type parameter must be declared as an abstract type (e.g. `T:type`).
+
+#### arguments
+#### return type
+#### variables
+#### statements
