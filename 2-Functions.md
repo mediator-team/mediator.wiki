@@ -72,6 +72,9 @@ function <T:type, len:int> f(v: T[len]) : int { ... }
 Parameters of a function can be terms and types. A term parameter must be declared together with its type (e.g. len) and a type parameter must be declared as an abstract type (e.g. `T:type`).
 
 #### arguments
+
+A function accepts zero or more arguments whose types are specified in its declaration.
+
 #### return type
 #### variables
 #### statements
