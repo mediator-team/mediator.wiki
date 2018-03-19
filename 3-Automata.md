@@ -54,7 +54,6 @@ A template includes a set of parameters for the automaton. The formal definition
 <parameter_type> ::= <type>
                      | <abstract_type>
                      | <function_type>
-                     | <entity_type>
 ```
 
 i.e. functions and entities can be used in templates, for example:
