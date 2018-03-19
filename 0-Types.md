@@ -121,3 +121,22 @@ Types of automata and systems are denoted by `<entity_type>`. Entity types inclu
 ```
 
 Entity types are mainly used in systems as types of components.
+
+## abstract types
+
+```
+<abstract_type> ::= 'type'
+```
+
+We use the simply keyword `type` to represent an abstract type, i.e. the general name of all the types. It is used to decorate type parameters in templates where the parameters could also be other terms or entities.
+
+For example, in C++ and Java we can define classes with templates like:
+```
+public class CLASS<T> {
+  ...
+}
+```
+In these languages all the template parameters are types, so you don't need extra types to decorate them. However, in Mediator they could be terms, types and even entities. So if we want to define a similar object here, we need to write:
+```
+automaton <T:type> AUTOMATON () { ... }
+```
