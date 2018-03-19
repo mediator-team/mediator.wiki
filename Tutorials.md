@@ -39,4 +39,27 @@ automaton counter () {
 }
 ```
 
+You can save the model as `counter.med` and use the `parse` command to test whether the model is correct under the current syntax definition.
+
+```
+./mediator.jar parse counter.med
+```
+
+and it will display
+
+```
+automaton counter () {
+	variables {
+	 	p: int 0 .. 1023 init 0;
+	}
+	transitions {
+		true -> p = p + 1 % 1024;
+	}
+}
+```
+
 ## 2 generate the model to an executable piece of code
+
+```
+generate resources/models/test/counter.med -e counter -t arduino
+```
